@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anano's Dreamy Site</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Indie+Flower&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- Welcome box -->
+<div id="welcome-box">
+    <span id="welcome-text"></span>
+</div>
+
+<!-- Navigation -->
+<nav id="menu">
+    <ul>
+        <li data-tab="about">About Me</li>
+        <li data-tab="photos">Photo Archives</li>
+        <li data-tab="china">Life in China</li>
+        <li data-tab="art">My Art</li>
+        <li data-tab="favorites">Favorites</li>
+        <li data-tab="writing">Writing</li>
+        <li data-tab="random">Random Stuff</li>
+        <li data-tab="contact">Contact Me</li>
+    </ul>
+</nav>
+
+<!-- ABOUT -->
+<div class="tab" id="about">
+    <h1>About Me</h1>
+    <p></p>
+
+    <div id="georgia-section">
+        <h2>My Home Country: საქართველო</h2>
+
+        <div class="slideshow-container">
+            <img src="images/georgia1.jpg.jpg" class="slide">
+            <img src="images/georgia2.jpg" class="slide">
+            <img src="images/georgia3.jpg" class="slide">
+        </div>
+
+        <p class="heartwarming-text">
+            Georgia is a small country with a huge and ancient history.
+            I am proud of my heritage and culture.
+        </p>
+    </div>
+
+    <div id="fun-facts">
+        <h2>Get to know me ✨</h2>
+
+        <div class="fact">
+            <span class="fact-title">Life 🥲❤️</span>
+            <p>
+                Born November 4, 2005. Living in China, working and studying,
+                building my future one step at a time.
+            </p>
+        </div>
+
+        <div class="fact">
+            <span class="fact-title">Hobbies ✌️😁</span>
+            <p>
+                Dance, books, music 24/7, painting, singing, instruments,
+                swimming, hiking, writing, solo travel and sea days 🌊
+            </p>
+        </div>
+    </div>
+</div>
+
+<!-- PHOTOS -->
+<div class="tab" id="photos">
+    <h1>Photo Archives</h1>
+    <p class="archive-intro">
+        Little frozen moments I didn’t want to forget 📓
+    </p>
+
+    <div class="photo-grid" id="photoGrid">
+
+        <div class="photo-card polaroid">
+            <img src="images/archive2.jpg.jpg">
+            <span class="caption">somewhere I felt safe</span>
+        </div>
+
+        <div class="photo-card soft">
+            <img src="images/archive3.jpg.jpg">
+            <span class="caption">soft memories</span>
+        </div>
+
+        <div class="photo-card">
+            <img src="images/archive4.jpg">
+            <span class="caption">held in time</span>
+        </div>
+
+    </div>
+</div>
+
+<!-- CHINA -->
+<div class="tab" id="china">
+    <h1>Life in China</h1>
+
+<div class="china-journal">
+
+    <div class="journal-slide active">
+        <img src="images/china1.jpg" alt="china memory">
+        <p class="journal-caption">
+            First weeks here. Everything felt unreal, like I was watching my life from afar.
+        </p>
+    </div>
+
+    <div class="journal-slide">
+        <img src="images/china2.jpg" alt="china memory">
+        <p class="journal-caption">
+            Streets full of noise, and yet I felt strangely alone — but calm.
+        </p>
+    </div>
+
+    <div class="journal-slide">
+        <video src="videos/china1.mp4" muted loop></video>
+        <p class="journal-caption">
+            Some days feel like a movie I don’t want to end.
+        </p>
+    </div>
+
+    <button class="journal-btn prev">‹</button>
+    <button class="journal-btn next">›</button>
+
+</div>
+
+</div>
+<!-- ART -->
+<div class="tab" id="art"><h1>My Art</h1>
+
+<div class="art-gallery">
+
+    <!-- LEFT SLIDESHOW -->
+    <div class="art-column">
+        <div class="art-slide active">
+            <img src="images/art1.jpg" alt="artwork">
+            <p class="art-caption">this one felt like breathing</p>
+        </div>
+
+        <div class="art-slide">
+            <img src="images/art2.jpg" alt="artwork">
+            <p class="art-caption">painted at 2am, heart too loud</p>
+        </div>
+    </div>
+
+    <!-- RIGHT SLIDESHOW -->
+    <div class="art-column">
+        <div class="art-slide active">
+            <img src="images/art3.jpg" alt="artwork">
+            <p class="art-caption">unfinished, like most feelings</p>
+        </div>
+
+        <div class="art-slide">
+            <img src="images/art4.jpg" alt="artwork">
+            <p class="art-caption">lines instead of words</p>
+        </div>
+    </div>
+
+</div>
+
+</div>
+
+<!-- Favs -->
+<div class="tab" id="favorites"><h1>Favorites</h1>
+    <h1>My Favorites</h1>
+    <p class="archive-intro">
+        Things that shaped me, stayed with me, or made life feel softer 🤍
+    </p>
+
+    <!-- BOOKS -->
+    <h2>📚 Favorite Books</h2>
+    <div class="polaroid-strip">
+        <div class="polaroid rotate-left square">
+            <img src="images/book1.jpg">
+            <p>felt like being understood</p>
+        </div>
+        <div class="polaroid rotate-right rounded">
+            <img src="images/book2.jpg">
+            <p>quiet comfort</p>
+        </div>
+        <div class="polaroid rotate-left circle">
+            <img src="images/book3.jpg">
+            <p>changed how I see things</p>
+        </div>
+    </div>
+
+    <!-- MOVIES -->
+    <h2>🎬 Favorite Movies</h2>
+    <div class="polaroid-strip">
+        <div class="polaroid rotate-right rounded">
+            <img src="images/movie1.jpg">
+            <p>watched on a heavy night</p>
+        </div>
+        <div class="polaroid rotate-left square">
+            <img src="images/movie2.jpg">
+            <p>felt like poetry</p>
+        </div>
+    </div>
+
+    <!-- TV SHOWS -->
+    <h2>📺 Favorite TV Shows</h2>
+    <div class="polaroid-strip">
+        <div class="polaroid rotate-left rounded">
+            <img src="images/show1.jpg">
+            <p>lived here for weeks</p>
+        </div>
+        <div class="polaroid rotate-right circle">
+            <img src="images/show2.jpg">
+            <p>comfort show</p>
+        </div>
+    </div>
+
+    <!-- MUSIC -->
+    <h2>🎵 Favorite Music</h2>
+    <div class="polaroid-strip">
+        <div class="polaroid rounded">
+            <iframe src="https://www.youtube.com/embed/VIDEO_ID_1"
+                allow="autoplay; encrypted-media" allowfullscreen></iframe>
+            <p>late night thoughts</p>
+        </div>
+        <div class="polaroid rounded">
+            <iframe src="https://www.youtube.com/embed/VIDEO_ID_2"
+                allowfullscreen></iframe>
+            <p>feels like home</p>
+        </div>
+    </div>
+
+    <!-- PLACES -->
+    <h2>🌍 Favorite Places</h2>
+    <div class="polaroid-strip">
+        <div class="polaroid rotate-left square">
+            <img src="images/place1.jpg">
+            <p>where I breathed freely</p>
+        </div>
+        <div class="polaroid rotate-right rounded">
+            <img src="images/place2.jpg">
+            <p>held me quietly</p>
+        </div>
+    </div>
+
+    <!-- FEELINGS -->
+    <h2>💭 Favorite Feelings</h2>
+    <div class="polaroid-strip">
+        <div class="polaroid rotate-left circle">
+            <img src="images/feeling1.jpg">
+            <p>soft happiness</p>
+        </div>
+        <div class="polaroid rotate-right circle">
+            <img src="images/feeling2.jpg">
+            <p>being seen</p>
+        </div>
+    </div>
+
+    <!-- PEOPLE -->
+    <h2>🫂 Favorite People</h2>
+    <div class="polaroid-strip">
+        <div class="polaroid rotate-left rounded">
+            <img src="images/person1.jpg">
+            <p>felt safe with you</p>
+        </div>
+        <div class="polaroid rotate-right square">
+            <img src="images/person2.jpg">
+            <p>you changed me</p>
+        </div>
+    </div>
+</div>
+</div>
+
+<!-- WRITING -->
+<div class="tab" id="writing">
+    <h1>Writing ✨</h1>
+
+    <div class="writing-container">
+
+        <!-- Book Slideshow -->
+        <div class="book-slideshow">
+            <img src="images/book-front.jpg" class="book-slide active" alt="Book front">
+            <img src="images/book-back.jpg" class="book-slide" alt="Book back">
+            <img src="images/book-together.jpg" class="book-slide" alt="Book together">
+        </div>
+
+        <!-- Book Info -->
+        <div class="book-info">
+            <h2>📖 Ukigomori</h2>
+
+            <p class="book-summary">
+                A story about time, love, loss, and the quiet desire to rewrite fate.  
+                It follows a girl who travels back in time — not to change the world,
+                but to save one person who meant everything.
+            </p>
+
+            <p class="coming-soon">
+                ✍️ This story is still being written…  
+                please be gentle with it.
+            </p>
+        </div>
+    </div>
+
+    <!-- Chapter Preview -->
+    <div class="chapter-preview">
+        <h3>First Chapter (preview)</h3>
+        <p id="chapter-text"></p>
+        <span class="chapter-note">— more pages will come soon</span>
+    </div>
+</div>
+</div>
+<!-- RANDOM STUFF -->
+<div class="tab" id="random">
+    <h1>Random Stuff</h1>
+    <p class="random-intro">
+        A little chaos, a little talent, a little me 💭
+    </p>
+
+    <!-- Dancing -->
+    <section class="random-section">
+        <h2>🩰 Dancing</h2>
+        <div class="video-grid">
+            <div class="video-card">
+                <video src="videos/dance1.mp4" muted loop></video>
+                <span class="caption">movement feels like home</span>
+            </div>
+
+            <div class="video-card">
+                <video src="videos/dance2.mp4" muted loop></video>
+                <span class="caption">late night practice</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Singing & Playing -->
+    <section class="random-section">
+        <h2>🎶 Singing & Playing</h2>
+        <div class="video-grid">
+            <div class="video-card soft">
+                <video src="videos/sing1.mp4" muted loop></video>
+                <span class="caption">recorded in my room</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Funny / Memes -->
+    <section class="random-section">
+        <h2>😂 Funny Things I Love</h2>
+        <div class="video-grid">
+            <div class="video-card chaotic">
+                <video src="videos/funny1.mp4" muted loop></video>
+                <span class="caption">don’t ask 😭</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Random Thoughts -->
+    <section class="random-section">
+        <h2>✍️ Random Thoughts</h2>
+        <div class="thoughts">
+            <p>• I romanticize bus rides at night</p>
+            <p>• Music fixes almost everything</p>
+            <p>• Sometimes silence feels loud</p>
+        </div>
+    </section>
+</div>
+</div>
+
+<!-- CONTACT ME -->
+<div class="tab" id="contact">
+    <h1>Find Me</h1>
+
+    <p class="contact-intro">
+        If you ever want to reach me, or just quietly pass by —  
+        I’m somewhere here 🤍
+    </p>
+
+    <div class="contact-grid">
+        <a href="https://facebook.com/YOURNAME" target="_blank" class="contact-card">
+            <span class="icon">📘</span>
+            <span class="label">Facebook</span>
+        </a>
+
+        <a href="https://instagram.com/YOURNAME" target="_blank" class="contact-card">
+            <span class="icon">📸</span>
+            <span class="label">Instagram</span>
+        </a>
+        <a href="https://instagram.com/YOURNAME" target="_blank" class="contact-card">
+            <span class="icon">📸</span>
+            <span class="label">Instagram</span>
+        </a>
+        <a href="https://instagram.com/YOURNAME" target="_blank" class="contact-card">
+            <span class="icon">📸</span>
+            <span class="label">Instagram</span>
+        </a>
+
+        <a href="https://youtube.com/@YOURNAME" target="_blank" class="contact-card">
+            <span class="icon">🎥</span>
+            <span class="label">YouTube</span>
+        </a>
+
+        <a href="https://tiktok.com/@YOURNAME" target="_blank" class="contact-card">
+            <span class="icon">🎶</span>
+            <span class="label">TikTok</span>
+        </a>
+    </div>
+    
+
+    <p class="contact-note">
+        Thank you for being here 🕊️
+    </p>
+</div>
+
+<!-- music -->
+<button id="music-btn">🎵 Play Music</button>
+<audio id="bg-music" src="music/music.mp3.mp3" loop></audio>
+
+<script src="js/script.js"></script>
+</body>
+</html>

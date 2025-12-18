@@ -1,0 +1,1050 @@
+/* ------------------------
+   General Styles
+------------------------- */
+body {
+    margin: 0;
+    font-family: 'Indie Flower', cursive;
+    background: #f7f0e9;
+    overflow-x: hidden;
+}
+
+#welcome-box {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: rgba(255, 255, 255, 0.8);
+    padding: 30px 50px;
+    border-radius: 15px;
+    text-align: center;
+    font-size: 2rem;
+    z-index: 1000;
+}
+
+/* ------------------------
+   Tabs & Menu
+------------------------- */
+.tab {
+    display: none;
+    padding: 100px 50px;
+    min-height: 100vh;
+    color: #333;
+    overflow: hidden;
+}
+
+#menu {
+    position: sticky;
+    top: 0;
+    background: rgba(255, 255, 255, 0.8);
+    z-index: 999;
+}
+
+#menu ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    margin: 0;
+    padding: 10px 0;
+}
+
+#menu li {
+    margin: 0 15px;
+    cursor: pointer;
+    font-size: 1.2rem;
+}
+
+/* Music button */
+#music-btn {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: rgba(255,255,255,0.8);
+    border: none;
+    padding: 10px 15px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 1.2rem;
+}
+
+/* ------------------------
+   About Me Styles
+------------------------- */
+#about {
+    background: url('../images/about-bg.jpg') no-repeat center center/cover;
+    position: relative;
+    color: #fff;
+    font-size: 1.2rem;
+    line-height: 1.8;
+    background-attachment: fixed; /* parallax */
+}
+
+#about::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.4);
+    z-index: 0;
+}
+
+#about h1, #about p {
+    position: relative;
+    z-index: 1;
+}
+
+#about h1 {
+    font-size: 3rem;
+    margin-bottom: 20px;
+    animation: fadeInUp 1s ease forwards;
+    opacity: 0;
+}
+
+#about p {
+    font-size: 1.3rem;
+    max-width: 700px;
+    animation: fadeInUp 2s ease forwards;
+    opacity: 0;
+}
+
+@keyframes fadeInUp {
+    0% {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ------------------------
+   Georgia Section
+------------------------- */
+#georgia-section {
+    margin-top: 50px;
+    text-align: center;
+}
+
+#georgia-section h2 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+    color: #a22543;
+}
+
+.slideshow-container {
+    position: relative;
+    max-width: 700px;
+    margin: 0 auto 20px auto;
+}
+
+.slide {
+    display: none;
+    width: 100%;
+    border-radius: 15px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+    animation: fadeSlide 1s ease-in-out;
+}
+
+@keyframes fadeSlide {
+    from {opacity: 0;}
+    to {opacity: 1;}
+}
+
+.heartwarming-text {
+    text-align: center;
+    margin: auto;
+    font-size: 1.2rem;
+    font-style: italic;
+    color: #fff;
+    text-shadow: 1px 1px 5px rgba(0,0,0,0.6);
+}
+
+/* ------------------------
+   Fun Facts – Journal Cards
+------------------------ */
+
+#fun-facts {
+    margin-top: 60px;
+    max-width: 720px;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 30px;
+    border-radius: 20px;
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(8px);
+    color: #fff;
+}
+
+#fun-facts h2 {
+    font-size: 2.2rem;
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+/* Base state (hidden) */
+.fact {
+    opacity: 0;
+    transform: translateY(25px);
+    background: rgba(255, 255, 255, 0.12);
+    border-radius: 16px;
+    padding: 22px;
+    margin-bottom: 22px;
+    transition: opacity 0.9s ease, transform 0.9s ease;
+}
+
+/* When JS adds .show */
+.fact.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.fact-title {
+    display: block;
+    font-size: 1.4rem;
+    margin-bottom: 8px;
+    color: #ffd1dc;
+}
+
+.fact p {
+    font-size: 1.2rem;
+    line-height: 1.7;
+}
+/* ------------------------
+   Photo Archives Page
+------------------------ */
+
+#photos {
+    background: url('../images/photos-bg.jpg') no-repeat center center/cover;
+    position: relative;
+    color: #fff;
+    background-attachment: fixed;
+}
+
+#photos::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.45);
+    z-index: 0;
+}
+
+#photos h1,
+#photos p,
+.photo-grid {
+    position: relative;
+    z-index: 1;
+}
+
+.archive-intro {
+    max-width: 600px;
+    margin: 0 auto 50px auto;
+    font-size: 1.3rem;
+    text-align: center;
+    opacity: 0;
+    animation: fadeInUp 1.5s ease forwards;
+}
+
+/* Grid */
+.photo-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 40px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+/* Polaroid cards */
+.photo-card {
+    background: #fff;
+    padding: 15px 15px 30px 15px;
+    border-radius: 12px;
+    box-shadow: 0 12px 25px rgba(0,0,0,0.3);
+    transform: rotate(-1deg);
+    transition: transform 0.5s ease, box-shadow 0.5s ease;
+    opacity: 0;
+    animation: fadeInUp 1.2s ease forwards;
+}
+
+.photo-card:nth-child(2) { animation-delay: 0.2s; }
+.photo-card:nth-child(3) { animation-delay: 0.4s; }
+.photo-card:nth-child(4) { animation-delay: 0.6s; }
+
+.photo-card:hover {
+    transform: translateY(-10px) rotate(0deg);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+}
+
+.photo-card img {
+    width: 100%;
+    border-radius: 8px;
+}
+
+/* Caption */
+.caption {
+    display: block;
+    margin-top: 12px;
+    text-align: center;
+    font-size: 1.1rem;
+    color: #444;
+}
+.photo-card {
+    position: relative;
+    overflow: hidden;
+    cursor: pointer;
+    transition: transform 0.6s ease, box-shadow 0.6s ease;
+}
+.photo-card:hover {
+    transform: translateY(-12px) scale(1.05);
+    box-shadow: 0 18px 36px rgba(0,0,0,0.5);
+}.photo-card.polaroid {
+    background: #fff;
+    padding: 10px 10px 25px;
+    border-radius: 6px;
+    box-shadow: 0 15px 25px rgba(0,0,0,0.25);
+}
+
+.photo-card.polaroid img {
+    border-radius: 4px;
+}
+.photo-card.soft {
+    background: #fdf6f0;
+    padding: 15px 15px 30px;
+    border-radius: 12px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+/* Tabs */
+.tab {
+    display: none;
+    padding: 100px 50px;
+    min-height: 100vh;
+}
+/* ------------------------
+   Life in China – Journal
+------------------------ */
+/* ------------------------
+   Life in China – Journal
+------------------------ */
+
+#china {
+    background: url('../images/china-bg.jpg') no-repeat center center/cover;
+    background-attachment: fixed;
+    position: relative;
+    color: #fff;
+}
+
+#china::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.45);
+}
+
+#china h1,
+#china p,
+.china-journal {
+    position: relative;
+    z-index: 1;
+}
+
+.china-intro {
+    max-width: 700px;
+    margin: 0 auto 40px;
+    font-size: 1.3rem;
+    text-align: center;
+    opacity: 0.9;
+}
+
+.china-journal {
+    max-width: 700px;
+    margin: auto;
+}
+
+.china-entry {
+    background: rgba(255,255,255,0.12);
+    border-radius: 18px;
+    padding: 25px;
+    margin-bottom: 30px;
+    backdrop-filter: blur(6px);
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 1s ease, transform 1s ease;
+}
+
+.china-entry.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.china-date {
+    display: block;
+    font-size: 1rem;
+    margin-bottom: 10px;
+    color: #ffd6d6;
+}
+/* ------------------------
+   Life in China – Journal Slideshow
+------------------------ */
+
+#china {
+    background: url('../images/china-bg.jpg') no-repeat center center/cover;
+    position: relative;
+    color: #fff;
+}
+
+#china::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.45);
+}
+
+#china h1,
+.china-journal {
+    position: relative;
+    z-index: 1;
+}
+
+.china-journal {
+    max-width: 700px;
+    margin: 60px auto;
+    position: relative;
+    perspective: 1200px;
+}
+
+.journal-slide {
+    display: none;
+    background: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+    transform-origin: left center;
+    animation: pageFlip 0.8s ease;
+}
+
+.journal-slide.active {
+    display: block;
+}
+
+.journal-slide img,
+.journal-slide video {
+    width: 100%;
+    display: block;
+}
+
+.journal-caption {
+    padding: 20px;
+    font-size: 1.2rem;
+    color: #333;
+    font-style: italic;
+}
+
+@keyframes pageFlip {
+    from {
+        transform: rotateY(-15deg);
+        opacity: 0;
+    }
+    to {
+        transform: rotateY(0);
+        opacity: 1;
+    }
+}
+
+/* buttons */
+.journal-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(255,255,255,0.7);
+    border: none;
+    font-size: 2rem;
+    padding: 8px 14px;
+    cursor: pointer;
+    border-radius: 50%;
+}
+
+.journal-btn.prev {
+    left: -50px;
+}
+
+.journal-btn.next {
+    right: -50px;
+}
+/* ------------------------
+   Art Window – Dual Slideshow
+------------------------ */
+
+#art {
+    background: #0f0f0f;
+    color: #fff;
+}
+
+.art-gallery {
+    display: flex;
+    gap: 40px;
+    height: 80vh;
+    padding: 40px;
+}
+
+.art-column {
+    flex: 1;
+    position: relative;
+    overflow: hidden;
+    border-radius: 16px;
+}
+
+.art-slide {
+    position: absolute;
+    inset: 0;
+    opacity: 0;
+    transform: scale(1.02);
+    transition: opacity 1.2s ease, transform 1.2s ease;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+}
+
+.art-slide.active {
+    opacity: 1;
+    transform: scale(1);
+}
+
+.art-slide img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.art-caption {
+    background: rgba(0,0,0,0.55);
+    padding: 20px;
+    font-style: italic;
+    font-size: 1.2rem;
+}
+/* ------------------------
+   Favourites Page
+------------------------ */
+
+#favorites {
+    background: url("../images/favorites-bg.jpg") center/cover fixed;
+    position: relative;
+}
+
+#favorites::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.6);
+}
+
+.favorites-container {
+    position: relative;
+    max-width: 900px;
+    margin: auto;
+    padding: 60px 20px;
+}
+
+.favorite-section {
+    margin-bottom: 80px;
+    animation: fadeUp 1.2s ease forwards;
+}
+
+.favorite-section h2 {
+    margin-bottom: 20px;
+    font-size: 1.8rem;
+}
+
+.fav-text {
+    font-style: italic;
+    line-height: 1.7;
+    opacity: 0.9;
+}
+
+/* Slideshow */
+.fav-slideshow {
+    position: relative;
+    height: 320px;
+    overflow: hidden;
+    border-radius: 16px;
+}
+
+.fav-slide {
+    position: absolute;
+    inset: 0;
+    opacity: 0;
+    transition: opacity 1s ease;
+}
+
+.fav-slide.active {
+    opacity: 1;
+}
+
+.fav-slide img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.fav-slide p {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    padding: 15px;
+    background: rgba(0,0,0,0.55);
+    font-style: italic;
+}
+
+/* Animation */
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+/* ------------------------
+   Polaroid Strip
+------------------------ */
+
+.polaroid-strip {
+    display: flex;
+    gap: 30px;
+    overflow-x: auto;
+    padding: 30px 10px;
+    scroll-snap-type: x mandatory;
+}
+
+.polaroid-strip::-webkit-scrollbar {
+    height: 6px;
+}
+.polaroid-strip::-webkit-scrollbar-thumb {
+    background: rgba(255,255,255,0.2);
+    border-radius: 10px;
+}
+
+/* Polaroid Card */
+.polaroid {
+    background: #fff;
+    padding: 12px 12px 20px;
+    width: 220px;
+    flex-shrink: 0;
+    scroll-snap-align: center;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.polaroid img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.polaroid p {
+    margin-top: 10px;
+    font-size: 0.9rem;
+    color: #444;
+    text-align: center;
+    font-style: italic;
+}
+
+/* Shapes */
+.square img {
+    border-radius: 6px;
+}
+
+.rounded img {
+    border-radius: 20px;
+}
+
+.circle img {
+    border-radius: 50%;
+}
+
+/* Rotation */
+.rotate-left {
+    transform: rotate(-4deg);
+}
+.rotate-right {
+    transform: rotate(4deg);
+}
+
+/* Hover effect */
+.polaroid:hover {
+    transform: scale(1.08) rotate(0deg);
+    box-shadow: 0 18px 40px rgba(0,0,0,0.35);
+}
+/* ------------------------
+   Favorites – Polaroid Style
+------------------------ */
+
+#favorites h2 {
+    margin-top: 50px;
+    margin-bottom: 15px;
+    font-size: 2rem;
+    text-align: center;
+}
+
+.polaroid-strip {
+    display: flex;
+    gap: 30px;
+    overflow-x: auto;
+    padding: 30px 10px;
+    scroll-snap-type: x mandatory;
+}
+
+.polaroid-strip::-webkit-scrollbar {
+    height: 6px;
+}
+.polaroid-strip::-webkit-scrollbar-thumb {
+    background: rgba(255,255,255,0.25);
+    border-radius: 10px;
+}
+
+/* Polaroid */
+.polaroid {
+    background: #fff;
+    padding: 12px 12px 18px;
+    width: 220px;
+    flex-shrink: 0;
+    scroll-snap-align: center;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.polaroid img,
+.polaroid iframe {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 12px;
+    border: none;
+}
+
+.polaroid p {
+    margin-top: 10px;
+    font-size: 0.95rem;
+    text-align: center;
+    color: #444;
+    font-style: italic;
+}
+
+/* Shapes */
+.square img { border-radius: 6px; }
+.rounded img { border-radius: 20px; }
+.circle img { border-radius: 50%; }
+
+/* Rotation */
+.rotate-left { transform: rotate(-4deg); }
+.rotate-right { transform: rotate(4deg); }
+
+/* Hover */
+.polaroid:hover {
+    transform: scale(1.08) rotate(0deg);
+    box-shadow: 0 18px 40px rgba(0,0,0,0.35);
+}
+
+/* ------------------------
+   Writing Section
+------------------------- */
+#writing {
+    background: url('../images/writing-bg.jpg') center/cover no-repeat;
+    position: relative;
+    color: #fff;
+}
+
+#writing::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.5);
+}
+
+#writing h1 {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    font-size: 3rem;
+    margin-bottom: 40px;
+}
+
+/* Layout */
+.writing-container {
+    position: relative;
+    z-index: 2;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    max-width: 1000px;
+    margin: auto;
+    align-items: center;
+}
+
+/* Slideshow */
+.book-slideshow {
+    position: relative;
+    width: 100%;
+    height: 400px;
+}
+
+.book-slide {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    opacity: 0;
+    transform: scale(0.95);
+    transition: opacity 1s ease, transform 1s ease;
+}
+
+.book-slide.active {
+    opacity: 1;
+    transform: scale(1);
+}
+
+/* Book info */
+.book-info {
+    font-size: 1.2rem;
+    line-height: 1.8;
+}
+
+.book-info h2 {
+    font-size: 2rem;
+    margin-bottom: 15px;
+}
+
+.book-summary {
+    margin-bottom: 20px;
+}
+
+.coming-soon {
+    font-style: italic;
+    opacity: 0.8;
+}
+
+/* Chapter preview */
+.chapter-preview {
+    position: relative;
+    z-index: 2;
+    max-width: 700px;
+    margin: 80px auto 0;
+    padding: 40px;
+    background: rgba(255,255,255,0.9);
+    color: #333;
+    border-radius: 15px;
+    font-family: 'Indie Flower', cursive;
+}
+
+.chapter-preview h3 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+#chapter-text {
+    white-space: pre-line;
+    font-size: 1.2rem;
+    min-height: 120px;
+}
+
+.chapter-note {
+    display: block;
+    text-align: center;
+    margin-top: 20px;
+    font-style: italic;
+    opacity: 0.7;
+}
+
+/* ------------------------
+   Random Stuff Page (Updated)
+------------------------- */
+#random {
+    background: url('../images/random-bg.jpg') no-repeat center center / cover;
+    background-attachment: fixed;
+    position: relative;
+    color: #fff;
+}
+
+/* soft dark overlay like other pages */
+#random::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.45);
+    z-index: 0;
+}
+
+/* make sure content is above overlay */
+#random * {
+    position: relative;
+    z-index: 1;
+}
+
+/* Intro text */
+.random-intro {
+    text-align: center;
+    font-size: 1.4rem;
+    margin-bottom: 60px;
+    opacity: 0.9;
+}
+
+/* Sections */
+.random-section {
+    margin-bottom: 90px;
+}
+
+.random-section h2 {
+    font-size: 2.2rem;
+    margin-bottom: 25px;
+    text-shadow: 0 4px 10px rgba(0,0,0,0.5);
+}
+
+/* ------------------------
+   Video Grid
+------------------------- */
+.video-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 30px;
+}
+
+/* Video Cards */
+.video-card {
+    position: relative;
+    border-radius: 22px;
+    overflow: hidden;
+    background: rgba(255,255,255,0.12);
+    backdrop-filter: blur(8px);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.35);
+    transition: transform 0.45s ease, box-shadow 0.45s ease;
+}
+
+.video-card video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Hover */
+.video-card:hover {
+    transform: scale(1.06);
+    box-shadow: 0 25px 50px rgba(0,0,0,0.5);
+}
+
+/* Mood Variants */
+.video-card.soft {
+    border-radius: 32px;
+}
+
+.video-card.chaotic {
+    transform: rotate(-2deg);
+}
+
+.video-card.chaotic:hover {
+    transform: rotate(0deg) scale(1.06);
+}
+
+/* Caption */
+.video-card .caption {
+    position: absolute;
+    bottom: 12px;
+    left: 14px;
+    font-size: 0.95rem;
+    background: rgba(0,0,0,0.55);
+    padding: 6px 14px;
+    border-radius: 14px;
+    text-shadow: 0 2px 6px rgba(0,0,0,0.6);
+}
+
+/* ------------------------
+   Random Thoughts
+------------------------- */
+.thoughts {
+    background: rgba(0, 0, 0, 0.4);
+    padding: 35px;
+    border-radius: 25px;
+    font-size: 1.25rem;
+    line-height: 1.9;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.4);
+}
+/* ------------------------
+   Contact Me Page
+------------------------- */
+#contact {
+    background: url('../images/contact-bg.jpg') no-repeat center center / cover;
+    background-attachment: fixed;
+    position: relative;
+    color: #fff;
+}
+
+/* soft overlay */
+#contact::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.45);
+    z-index: 0;
+}
+
+#contact * {
+    position: relative;
+    z-index: 1;
+}
+
+/* Intro */
+.contact-intro {
+    text-align: center;
+    font-size: 1.4rem;
+    margin: 40px auto 70px;
+    max-width: 600px;
+    opacity: 0.9;
+}
+
+/* Grid */
+.contact-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 30px;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+/* Cards */
+.contact-card {
+    text-decoration: none;
+    background: rgba(255,255,255,0.15);
+    backdrop-filter: blur(8px);
+    border-radius: 25px;
+    padding: 30px 20px;
+    text-align: center;
+    color: #fff;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.4);
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.contact-card:hover {
+    transform: translateY(-8px) scale(1.05);
+    box-shadow: 0 25px 55px rgba(0,0,0,0.55);
+}
+
+/* Icon */
+.contact-card .icon {
+    display: block;
+    font-size: 2.5rem;
+    margin-bottom: 12px;
+}
+
+/* Label */
+.contact-card .label {
+    font-size: 1.2rem;
+}
+
+/* Ending note */
+.contact-note {
+    text-align: center;
+    margin-top: 80px;
+    font-size: 1.2rem;
+    opacity: 0.8;
+}
